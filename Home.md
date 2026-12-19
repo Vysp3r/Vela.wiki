@@ -1,4 +1,4 @@
-Vela is a keyboard-first desktop shell for Hyprland. Start with [Installation and recovery](https://github.com/Vysp3r/Vela/wiki/Installation) to choose a package, verify a GitHub download, and open the launcher.
+Vela is a keyboard-first desktop shell for Hyprland, built with Quickshell and Rust.
 
 ## What do you want to do?
 
