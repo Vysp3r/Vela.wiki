@@ -2,7 +2,6 @@
 
 - [Home](https://github.com/Vysp3r/Vela/wiki/Home)
 - [Installation and recovery](https://github.com/Vysp3r/Vela/wiki/Installation)
-- [GitHub Releases](https://github.com/Vysp3r/Vela/releases)
 
 **Use Vela**
 
@@ -23,3 +22,5 @@
 - [Power & Lock](https://github.com/Vysp3r/Vela/wiki/Power-and-Lock)
 - [Session and idle policy](https://github.com/Vysp3r/Vela/wiki/Session-and-Idle-Policy)
 - [Accessibility](https://github.com/Vysp3r/Vela/wiki/Accessibility)
+
+[Releases](https://github.com/Vysp3r/Vela/releases) · [Issues](https://github.com/Vysp3r/Vela/issues) · [Developer docs](https://github.com/Vysp3r/Vela/tree/main/docs)
