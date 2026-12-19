@@ -1,6 +1,7 @@
+**[Home](https://github.com/Vysp3r/Vela/wiki/Home)**
+
 **Start here**
 
-- [Home](https://github.com/Vysp3r/Vela/wiki/Home)
 - [Installation and recovery](https://github.com/Vysp3r/Vela/wiki/Installation)
 
 **Use Vela**
