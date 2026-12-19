@@ -1,5 +1,3 @@
-Vela is a keyboard-first desktop shell for Hyprland, built with Quickshell and Rust.
-
 ## What do you want to do?
 
 | Task | Guide |
