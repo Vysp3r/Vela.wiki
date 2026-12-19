@@ -11,4 +11,4 @@ Vela is a keyboard-first desktop shell for Hyprland. Start with [Installation an
 | Capture a region, window, or display | [Screenshots](https://github.com/Vysp3r/Vela/wiki/Screenshots) |
 | Set idle timing or check a battery | [Session and idle policy](https://github.com/Vysp3r/Vela/wiki/Session-and-Idle-Policy) · [Power & Lock](https://github.com/Vysp3r/Vela/wiki/Power-and-Lock) |
 
-[GitHub Releases](https://github.com/Vysp3r/Vela/releases) hosts package downloads and release notes. For bugs, use [GitHub Issues](https://github.com/Vysp3r/Vela/issues). For implementation and testing, see the [developer docs](https://github.com/Vysp3r/Vela/blob/main/docs/README.md).
+[Releases](https://github.com/Vysp3r/Vela/releases) · [Issues](https://github.com/Vysp3r/Vela/issues) · [Developer docs](https://github.com/Vysp3r/Vela/tree/main/docs)
